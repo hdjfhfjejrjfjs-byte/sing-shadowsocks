@@ -1,0 +1,27 @@
+[package]
+name = "sing-shadowsocks"
+version = "0.3.0"
+edition = "2024"
+description = "Unified pure-Rust Tokio async Shadowsocks (AEAD, AEAD-2022 BLAKE3/EIH, Stream, MultiUser, Relay) client & server crate"
+license = "MIT"
+
+[dependencies]
+sing = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing.git", branch = "v5" }
+aes = "0.8"
+aes-gcm = "0.10"
+async-trait = "0.1"
+base64 = "0.22"
+blake3 = "1.5"
+chacha20 = "0.9"
+chacha20poly1305 = "0.10"
+ctr = "0.9"
+hkdf = "0.12"
+md-5 = "0.10"
+parking_lot = "0.12"
+rand = "0.8"
+sha1 = "0.10"
+sha2 = "0.10"
+tokio = { version = "1.43", features = ["rt", "net", "sync", "time", "io-util", "macros"] }
+
+[dev-dependencies]
+tokio = { version = "1.43", features = ["full", "test-util"] }
